@@ -2,7 +2,7 @@ Welcome to the MechRoguelike wiki!
 
 # Introduction
 
-This is the repositry for all documenation about **Time Warriors** the game.
+This is the repositry for all documenation about **Mech Roguelike** the game.
 
 Everything should be documented in this Wiki.
 
