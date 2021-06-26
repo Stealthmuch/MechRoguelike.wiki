@@ -11,18 +11,18 @@ PC for the start, with the potential of moving onto consoles as the game progres
 Roguelike
 
 ## Core Gameplay:
-Players will fight their way through historical warrior societies, defeating enemies to try and save that part of history from the time wizard and his minions.
+Roguelike, Choose a Mech which will have a passive ability or mech specific ability as well as 2 weapons from the ones you have unlocked.
 
 ## Core Game Mechanics:
 Attack enemies with Quick attack, Special attack, Charge and parry/block to kill them. Enter and leave the shadow world to help defeat tougher enemies or avoid some combat all together
 
 ## Goals:
-Defeat enemies and work your way through the levels to save history.
+Defeat enemies and work your way through the levels to unlock more weapons and mechs and become more powerful.
 
 ## Components:
 The level itself.
 Buildings
-Weapons which have different hit boxes and damages.
+Weapons which have different styles
 Enemies
 
 
